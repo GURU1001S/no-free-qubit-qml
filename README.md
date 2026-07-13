@@ -101,5 +101,3 @@ python experiments/01_factorial_ablation.py
   note    = {Preprint}
 }
 ```
-
-**Scope:** noiseless/lightly-noised simulation, $n \leq 8$ qubits, fixed ansatz/embedding, synthetic SCM data. See `paper/sections/discussion.tex` §4.8–4.9 for limitations and future work.
